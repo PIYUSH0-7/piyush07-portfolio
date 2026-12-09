@@ -4,7 +4,7 @@
 
 Focus on showing off real-world user metrics and direct contributions in your portfolio site.
 
-*Daily Insight:* Focus on reducing algorithmic complexity and optimizing critical paths.
+*Daily Insight:* Refactor design patterns to improve scalability and maintainability.
 
 <!-- THOUGHT_END -->
 
